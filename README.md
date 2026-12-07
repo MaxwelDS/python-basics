@@ -45,6 +45,16 @@ Covers:
 4. Select a Python kernel.
 5. Run the notebook cells to view the outputs.
 
+
+## Program Outputs
+
+### Mama Mboga Shop Assistant
+![Shop Output](screenshots/shop-output.png)
+
+### Python Practice and M-Pesa Message Reader
+![Practice Output](screenshots/practice-output.png)
+
+
 ## Author
 
 **Maxwel Njiru**
